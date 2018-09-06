@@ -9,7 +9,7 @@
 
 * Now, click on ‘show all files’ icon in the solution explorer. It should list down the files we moved to this project. We have to add them to the project now. Do this in the following way for all the new files:
 
-* Open the file ConsoleApplication#.cpp, delete the main function, and copy the main function from this link to here. Also, add the line ‘ system("pause"); ’ before ‘ return 0 ’ statement. It makes sure the output window stays open as long as we want. Additionally, remove the header stdafx.h and insert the following headers in this file:
+* Open the file ConsoleApplication#.cpp, delete the main function, and copy the main function from this link to here. Also, add the line `system("pause");` before `return 0` statement. It makes sure the output window stays open as long as we want. Additionally, remove the header stdafx.h and insert the following headers in this file:
   * #include "include/explore.h"
   * #include "targetver.h"
   * #include <stdio.h>
