@@ -5,7 +5,7 @@
   * Stdafx.cpp
   * Stdafx.h
 
-* Copy the (CMakelists.txt)[https://github.com/Mentalab-hub/libexplorecpp] file and include folder from this link to here. The folder would look like this:
+* Copy the [CMakelists.txt](https://github.com/Mentalab-hub/libexplorecpp) file and include folder from this link to here. The folder would look like this:
 
 * Now, click on ‘show all files’ icon in the solution explorer. It should list down the files we moved to this project. We have to add them to the project now. Do this in the following way for all the new files:
 
