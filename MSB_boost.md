@@ -10,7 +10,7 @@
   * Bootstrap-vcpkg.bat
   * vcpkg install boost:x86-windows
   * vcpkg integrate install
-  * vcpkg install boost-asio:x86-windows (not needed actually)
-  * vcpkg install boost-endian:x86-windows (not needed actually)
+  * vcpkg install boost-asio:x86-windows (May not needed actually. No harm in trying)
+  * vcpkg install boost-endian:x86-windows (May not needed actually. No harm in trying)
 * Remember that Microsoft Visual Studio offers 32 bit (x86) version. So, any 64 bit (x64) installation via vcpkg will not work. For more information, read [this](https://stackoverflow.com/questions/44360738/how-to-install-visual-studio-2017-64bit-version-explicitly)
 
