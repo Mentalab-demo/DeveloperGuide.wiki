@@ -13,23 +13,23 @@
   ![](https://github.com/Mentalab-demo/DeveloperGuide/blob/master/figures/API_3.png)
 
 * Open the file ConsoleApplication#.cpp, delete the main function, and copy the main function from this [link](https://github.com/Mentalab-demo/DeveloperGuide/blob/master/cpp_API_base/main) to here. Also, add the line `system("pause");` before `return 0` statement. It makes sure the output window stays open as long as we want. Additionally, remove the header stdafx.h and insert the following headers in this file:
-  * #include "include/explore.h"
-  * #include "targetver.h"
-  * #include <stdio.h>
-  * #include <tchar.h>
-  * #include <iostream>
-  * #include "include/data_parser.h"
+  * #include "include/explore.h".
+  * #include "targetver.h".
+  * #include <stdio.h>.
+  * #include <tchar.h>.
+  * #include <iostream>.
+  * #include "include/data_parser.h".
 
 * Since we want that all files of the project are able to find the header files in the ‘include’ folder, we add this path in the include additional directory. Go to your Project (ConsoleApplication#) properties (Project -> Properties -> Configuration Properties -> C/C++ -> General), and in the field 'Additional Include Directories', add path to your 'include folder'.
   ![](https://github.com/Mentalab-demo/DeveloperGuide/blob/master/figures/API_4.png)
 
-* The way the code is written, there is a warning due to some copy commands because it could intrude into some reserved memory of the system. More about this can be read [here](https://stackoverflow.com/questions/42003997/c-array-copy-showing-errors-in-vc%3E). For now, we are just ignoring it by doing this.
+* Due to the way the code is written, there is a warning due to some copy commands because it has the potential to intrude into some reserved memory of the system. More about this issue can be read [here](https://stackoverflow.com/questions/42003997/c-array-copy-showing-errors-in-vc%3E). For now, we are just ignoring it by doing the following:
   * Go to the properties of your C++ project.
   * Expand the "C/C++".
   * Advanced: Disable Specific Warnings: 4996.
 
-* By default, the project comes with a precompiled header, which was stdafx.h. Since we deleted it, we have to turn off this default option. Do this:
-  * In the 'Solution Explorer' pane of the project, right-click the 'project name', and then click 'Properties'.
+* By default, the project comes with a precompiled header, which was stdafx.h. Since we deleted it, we have to turn off this default option. Please do this in order to achieve this:
+  * In the 'Solution Explorer' pane of the project, right-click the 'project name' and then click 'Properties'.
   * In the left pane, click the C/C++ folder.
   * Click the 'Precompiled Headers' mode.
   * In the right pane, click 'Create/Use Precompiled Header', and then click 'Not Using Precompiled Headers'.
