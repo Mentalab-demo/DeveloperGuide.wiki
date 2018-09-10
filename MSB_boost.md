@@ -1,5 +1,5 @@
 **Prerequisites for c++ code on windows:**
-* Microsoft Visual Studio 2015 or highter.
+* Microsoft Visual Studio 2015 or higher.
 * Boost C++ Libraries: http://www.boost.org.
 
 
