@@ -3,8 +3,8 @@
   ![](https://github.com/Mentalab-demo/DeveloperGuide/blob/master/figures/API_1.png)
 
 * Go to the directory where the project is created. Delete the following files as we don’t need them because we would be adding our own files to the project:
-  * Stdafx.cpp
-  * Stdafx.h
+  * Stdafx.cpp.
+  * Stdafx.h.
 
 * Copy the 'CMakelists.txt' file and 'include folder' from this [link](https://github.com/Mentalab-demo/DeveloperGuide/tree/master/cpp_API_base) to here. The folder would look like this:
   ![](https://github.com/Mentalab-demo/DeveloperGuide/blob/master/figures/API_2.png)
